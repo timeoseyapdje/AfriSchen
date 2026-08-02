@@ -3,8 +3,8 @@ const translations = {
     brand: "AfriqueSchengen",
     nav: { home: "Accueil", services: "Services", gallery: "Galerie", contact: "Contact", cta: "Rendez-vous" },
     footer: {
-      tagline: "Couture sur mesure à Yaoundé, depuis l'atelier d'Essos.",
-      address: "Essos, Yaoundé, Cameroun",
+      tagline: "Couture sur mesure à Yaoundé, depuis l'atelier de Chapelle Nsimeyong.",
+      address: "Chapelle Nsimeyong, Yaoundé, Cameroun",
       whatsapp: "WhatsApp",
       hours: "Lun–Sam · 9h–18h",
       rights: "Tous droits réservés."
@@ -13,7 +13,7 @@ const translations = {
       kicker: "Yaoundé · Couture sur mesure",
       heroLine1: "Ton tissu, ta silhouette,",
       heroLine2: "cousus avec soin.",
-      heroSub: "À l'atelier d'Essos, on taille robes, tenues traditionnelles et pièces de fête dans le pagne et le wax que tu aimes — à ta mesure, à ton rythme.",
+      heroSub: "À l'atelier de Chapelle Nsimeyong, on taille robes, tenues traditionnelles et pièces de fête dans le pagne et le wax que tu aimes — à ta mesure, à ton rythme.",
       ctaPrimary: "Prendre rendez-vous",
       ctaGhost: "Voir la galerie",
       stats: [
@@ -30,11 +30,11 @@ const translations = {
       ],
       splitKicker: "L'atelier",
       splitTitle: "Un atelier qui te ressemble",
-      splitNote: "Depuis plus de dix ans, l'atelier d'Essos habille les femmes et les hommes de Yaoundé pour les grandes occasions comme pour le quotidien. Chaque tenue est pensée avec toi, du choix du tissu à la dernière retouche.",
+      splitNote: "Depuis plus de dix ans, l'atelier de Chapelle Nsimeyong habille les femmes et les hommes de Yaoundé pour les grandes occasions comme pour le quotidien. Chaque tenue est pensée avec toi, du choix du tissu à la dernière retouche.",
       quote: "« J'ai apporté une photo trouvée en ligne et je suis repartie avec la robe de mes rêves, à ma taille exacte. »",
       quoteBy: "— Solange, mariée en 2025",
       closeTitle: "Ta prochaine tenue commence ici",
-      closeSub: "Écris-nous sur WhatsApp ou passe à l'atelier d'Essos — on prend tes mesures et on parle tissu."
+      closeSub: "Écris-nous sur WhatsApp ou passe à l'atelier de Chapelle Nsimeyong — on prend tes mesures et on parle tissu."
     },
     services: {
       kicker: "Nos services",
@@ -87,7 +87,7 @@ const translations = {
       whatsappLabel: "WhatsApp",
       whatsappValue: "+237 6 77 12 34 56",
       addressLabel: "Adresse",
-      addressValue: "Carrefour Essos, Yaoundé",
+      addressValue: "Chapelle Nsimeyong, Yaoundé",
       hoursLabel: "Horaires",
       hoursValue: "Lundi – Samedi, 9h – 18h",
       socialLabel: "Réseaux",
@@ -102,8 +102,8 @@ const translations = {
     brand: "AfriqueSchengen",
     nav: { home: "Home", services: "Services", gallery: "Gallery", contact: "Contact", cta: "Book now" },
     footer: {
-      tagline: "Made-to-measure sewing in Yaoundé, from the Essos workshop.",
-      address: "Essos, Yaoundé, Cameroon",
+      tagline: "Made-to-measure sewing in Yaoundé, from the Chapelle Nsimeyong workshop.",
+      address: "Chapelle Nsimeyong, Yaoundé, Cameroon",
       whatsapp: "WhatsApp",
       hours: "Mon–Sat · 9am–6pm",
       rights: "All rights reserved."
@@ -112,7 +112,7 @@ const translations = {
       kicker: "Yaoundé · Made-to-measure",
       heroLine1: "Your fabric, your fit,",
       heroLine2: "stitched with care.",
-      heroSub: "From our Essos workshop, we cut dresses, traditional outfits and event pieces in the pagne and wax you love — to your measurements, at your pace.",
+      heroSub: "From our Chapelle Nsimeyong workshop, we cut dresses, traditional outfits and event pieces in the pagne and wax you love — to your measurements, at your pace.",
       ctaPrimary: "Book an appointment",
       ctaGhost: "See the gallery",
       stats: [
@@ -129,11 +129,11 @@ const translations = {
       ],
       splitKicker: "The workshop",
       splitTitle: "A workshop that looks like you",
-      splitNote: "For over ten years, the Essos workshop has been dressing the women and men of Yaoundé for big occasions and everyday life alike. Every outfit is planned with you, from the fabric to the last stitch.",
+      splitNote: "For over ten years, the Chapelle Nsimeyong workshop has been dressing the women and men of Yaoundé for big occasions and everyday life alike. Every outfit is planned with you, from the fabric to the last stitch.",
       quote: "\"I brought in a photo I'd found online and left with the dress of my dreams, in my exact size.\"",
       quoteBy: "— Solange, married in 2025",
       closeTitle: "Your next outfit starts here",
-      closeSub: "Message us on WhatsApp or stop by the Essos workshop — we'll take your measurements and talk fabric."
+      closeSub: "Message us on WhatsApp or stop by the Chapelle Nsimeyong workshop — we'll take your measurements and talk fabric."
     },
     services: {
       kicker: "Our services",
@@ -186,7 +186,7 @@ const translations = {
       whatsappLabel: "WhatsApp",
       whatsappValue: "+237 6 77 12 34 56",
       addressLabel: "Address",
-      addressValue: "Carrefour Essos, Yaoundé",
+      addressValue: "Chapelle Nsimeyong, Yaoundé",
       hoursLabel: "Hours",
       hoursValue: "Monday – Saturday, 9am – 6pm",
       socialLabel: "Social",
