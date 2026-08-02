@@ -6,8 +6,21 @@
 <title>Contact — AfriqueSchengen</title>
 <meta name="description" content="Contactez l'atelier AfriqueSchengen sur WhatsApp, par téléphone ou via le formulaire de contact.">
 <link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/loader.css">
 </head>
 <body>
+<div id="loader" class="loader" role="status" aria-live="polite" aria-label="Chargement">
+  <div class="loader-rig">
+    <svg class="loader-needle" viewBox="0 0 40 80" width="40" height="80" aria-hidden="true">
+      <path d="M20 14 C 6 20, 6 38, 20 42 C 34 46, 34 58, 20 60" fill="none" style="stroke:var(--color-accent)" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="20" y1="6" x2="20" y2="70" style="stroke:var(--color-neutral-800)" stroke-width="4" stroke-linecap="round"/>
+      <ellipse cx="20" cy="14" rx="3.4" ry="5.5" fill="none" style="stroke:var(--color-neutral-800)" stroke-width="2.5"/>
+    </svg>
+    <div class="loader-track"></div>
+  </div>
+  <div class="loader-brand">AfriqueSchengen</div>
+  <div class="loader-tag">On enfile l'aiguille…</div>
+</div>
 <div id="nav"></div>
 <div class="wrap">
   <main id="content"></main>
@@ -15,7 +28,9 @@
 <div id="footer"></div>
 <script type="module">
   import { renderContact } from './js/site.js';
+  import { hideLoader } from './js/loader.js';
   renderContact();
+  hideLoader();
 </script>
 </body>
 </html>
