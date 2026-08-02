@@ -1,7 +1,7 @@
 const MIN_VISIBLE_MS = 550;
 const start = performance.now();
 
-export function hideLoader() {
+function hideLoader() {
   const el = document.getElementById('loader');
   if (!el) return;
   const elapsed = performance.now() - start;

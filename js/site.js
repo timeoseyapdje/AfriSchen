@@ -1,5 +1,3 @@
-import { translations } from './i18n.js';
-
 const LANG_KEY = 'as-lang';
 
 const icons = {
@@ -293,5 +291,3 @@ function renderContact() {
     window.open(`https://wa.me/237677123456?text=${text}`, '_blank', 'noopener');
   });
 }
-
-export { renderHome, renderServices, renderGallery, renderContact };

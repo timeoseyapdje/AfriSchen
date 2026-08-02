@@ -1,4 +1,4 @@
-export const translations = {
+const translations = {
   fr: {
     brand: "AfriqueSchengen",
     nav: { home: "Accueil", services: "Services", gallery: "Galerie", contact: "Contact", cta: "Rendez-vous" },
