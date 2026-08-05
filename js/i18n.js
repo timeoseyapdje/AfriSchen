@@ -7,7 +7,11 @@ const translations = {
       address: "Chapelle Nsimeyong, Yaoundé, Cameroun",
       whatsapp: "WhatsApp",
       hours: "Lun–Sam · 9h–18h",
-      rights: "Tous droits réservés."
+      rights: "Tous droits réservés.",
+      newsletterTitle: "Reste informé(e)",
+      newsletterSub: "Nouveaux modèles, tissus et promos — directement par email.",
+      newsletterPlaceholder: "Ton adresse email",
+      newsletterCta: "S'abonner"
     },
     home: {
       kicker: "Yaoundé · Couture sur mesure",
@@ -41,7 +45,7 @@ const translations = {
       splitTitle: "Un atelier qui te ressemble",
       splitNote: "Depuis plus de dix ans, l'atelier de Chapelle Nsimeyong habille les femmes et les hommes de Yaoundé pour les grandes occasions comme pour le quotidien. Chaque tenue est pensée avec toi, du choix du tissu à la dernière retouche.",
       quote: "« J'ai apporté une photo trouvée en ligne et je suis repartie avec la robe de mes rêves, à ma taille exacte. »",
-      quoteBy: "— Solange, mariée en 2025",
+      quoteBy: "— Marinde, mariée en 2026",
       closeTitle: "Ta prochaine tenue commence ici",
       closeSub: "Écris-nous sur WhatsApp ou passe à l'atelier de Chapelle Nsimeyong — on prend tes mesures et on parle tissu."
     },
@@ -115,7 +119,11 @@ const translations = {
       address: "Chapelle Nsimeyong, Yaoundé, Cameroon",
       whatsapp: "WhatsApp",
       hours: "Mon–Sat · 9am–6pm",
-      rights: "All rights reserved."
+      rights: "All rights reserved.",
+      newsletterTitle: "Stay in the loop",
+      newsletterSub: "New designs, fabrics and promos — straight to your inbox.",
+      newsletterPlaceholder: "Your email address",
+      newsletterCta: "Subscribe"
     },
     home: {
       kicker: "Yaoundé · Made-to-measure",
@@ -149,7 +157,7 @@ const translations = {
       splitTitle: "A workshop that looks like you",
       splitNote: "For over ten years, the Chapelle Nsimeyong workshop has been dressing the women and men of Yaoundé for big occasions and everyday life alike. Every outfit is planned with you, from the fabric to the last stitch.",
       quote: "\"I brought in a photo I'd found online and left with the dress of my dreams, in my exact size.\"",
-      quoteBy: "— Solange, married in 2025",
+      quoteBy: "— Marinde, married in 2026",
       closeTitle: "Your next outfit starts here",
       closeSub: "Message us on WhatsApp or stop by the Chapelle Nsimeyong workshop — we'll take your measurements and talk fabric."
     },
