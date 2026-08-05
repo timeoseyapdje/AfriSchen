@@ -28,6 +28,15 @@ const translations = {
         { title: "Tenues d'événement", copy: "Mariage, deuil, anniversaire, fête de fin d'année : on habille toute la famille avec des tenues assorties, prêtes pour le grand jour." },
         { title: "Tissus & wax", copy: "Pagne, wax, bazin, dentelle : un large choix de tissus en boutique, avec des conseils pour bien les associer." }
       ],
+      groupKicker: "À la une",
+      groupTitle: "Des tenues en groupe pour votre événement",
+      groupSub: "Mariage, anniversaire, baptême, sortie d'entreprise : on coud les tenues de tout ton groupe dans un tissu unique, assorties et prêtes pour le jour J.",
+      groupPoints: [
+        { title: "10 tenues et plus", copy: "Cortège, famille, équipe : on prend toutes les mesures et on coud en série, sans compromis sur la finition." },
+        { title: "Un seul tissu", copy: "Le tissu est acheté en gros pour tout le groupe, pour une teinte et un rendu parfaitement assortis." },
+        { title: "Un seul interlocuteur", copy: "Un rendez-vous, un devis global, un suivi de production — jusqu'à la livraison groupée." }
+      ],
+      groupCta: "Demander un devis groupe",
       splitKicker: "L'atelier",
       splitTitle: "Un atelier qui te ressemble",
       splitNote: "Depuis plus de dix ans, l'atelier de Chapelle Nsimeyong habille les femmes et les hommes de Yaoundé pour les grandes occasions comme pour le quotidien. Chaque tenue est pensée avec toi, du choix du tissu à la dernière retouche.",
@@ -127,6 +136,15 @@ const translations = {
         { title: "Event outfits", copy: "Weddings, mourning, birthdays, end-of-year parties: we dress the whole family in matching outfits, ready for the big day." },
         { title: "Fabrics & wax", copy: "Pagne, wax, bazin, lace: a wide choice of fabrics in store, with advice on how to pair them." }
       ],
+      groupKicker: "Featured",
+      groupTitle: "Group outfits for your event",
+      groupSub: "Wedding, birthday, christening, company outing: we sew your whole group's outfits in one fabric, matching and ready for the big day.",
+      groupPoints: [
+        { title: "10 outfits or more", copy: "Bridal party, family, team: we take every measurement and sew in a batch, without compromising the finish." },
+        { title: "One single fabric", copy: "The fabric is bought in bulk for the whole group, for a perfectly matching color and look." },
+        { title: "One point of contact", copy: "One meeting, one overall quote, one production follow-up — through to the group delivery." }
+      ],
+      groupCta: "Request a group quote",
       splitKicker: "The workshop",
       splitTitle: "A workshop that looks like you",
       splitNote: "For over ten years, the Chapelle Nsimeyong workshop has been dressing the women and men of Yaoundé for big occasions and everyday life alike. Every outfit is planned with you, from the fabric to the last stitch.",

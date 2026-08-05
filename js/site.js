@@ -117,6 +117,22 @@ function renderHome() {
       </div>
     </section>
 
+    <section style="padding-bottom:56px">
+      <div style="background:var(--color-accent-100);border-radius:40px;padding:44px clamp(24px,4vw,56px)">
+        <span class="tag tag-accent-2" style="margin-bottom:16px">${t.groupKicker}</span>
+        <h2 style="font-size:28px;margin:10px 0 10px;max-width:26ch">${t.groupTitle}</h2>
+        <p style="font-size:15px;line-height:1.65;max-width:58ch;margin:0 0 28px;color:color-mix(in srgb, var(--color-text) 78%, transparent)">${t.groupSub}</p>
+        <div class="grid-3" style="margin-bottom:28px">
+          ${t.groupPoints.map(p => `
+            <div style="background:var(--color-bg);border-radius:24px;padding:20px">
+              <h4 style="font-size:16px;margin:0 0 6px">${p.title}</h4>
+              <p style="font-size:13.5px;line-height:1.55;margin:0;color:color-mix(in srgb, var(--color-text) 78%, transparent)">${p.copy}</p>
+            </div>`).join('')}
+        </div>
+        <a href="contact.html" class="btn btn-primary" style="height:44px;padding-inline:24px">${t.groupCta}</a>
+      </div>
+    </section>
+
     <section class="grid-2 section">
       <div>
         <span style="display:block;font-size:13px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:12px">${t.splitKicker}</span>
@@ -124,7 +140,7 @@ function renderHome() {
         <p style="font-size:15px;line-height:1.7;color:color-mix(in srgb, var(--color-text) 78%, transparent);max-width:48ch">${t.splitNote}</p>
       </div>
       <div class="washed" style="border-radius:36px;overflow:hidden">
-        ${placeholder("Photo de l'atelier", '4/3')}
+        <img src="img/atelier.jpg" alt="L'atelier de couture, machines à coudre et fils" style="width:100%;aspect-ratio:4/3;object-fit:cover">
       </div>
     </section>
 
