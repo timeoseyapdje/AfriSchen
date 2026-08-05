@@ -180,8 +180,14 @@ function renderHome() {
           <div class="carousel-track" style="display:flex;transition:transform 0.5s ease">
             ${t.groupSlides.map(s => `
               <div class="carousel-slide" style="flex:0 0 100%;min-width:0;padding-right:8px">
-                <h2 style="font-size:28px;margin:0 0 10px;max-width:26ch">${s.title}</h2>
-                <p style="font-size:15px;line-height:1.65;max-width:58ch;margin:0;color:color-mix(in srgb, var(--color-text) 78%, transparent)">${s.sub}</p>
+                <div class="washed" style="border-radius:28px;overflow:hidden">
+                  ${placeholder(s.photoLabel, '16/9')}
+                </div>
+                <div style="padding-top:16px">
+                  <span class="tag tag-accent-2" style="margin-bottom:10px">${s.tag}</span>
+                  <h2 style="font-size:24px;margin:10px 0 8px;max-width:26ch">${s.title}</h2>
+                  <p style="font-size:14.5px;line-height:1.6;max-width:58ch;margin:0;color:color-mix(in srgb, var(--color-text) 78%, transparent)">${s.sub}</p>
+                </div>
               </div>`).join('')}
           </div>
         </div>
