@@ -8,8 +8,42 @@ const icons = {
   image: '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="9" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>',
   instagramStitch: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.8" stroke-width="1.6" stroke-dasharray="2 2.6"/><rect x="8" y="8" width="8" height="8" rx="2.6" stroke-width="1.5"/><circle cx="12" cy="12" r="2.1" stroke-width="1.5"/><circle cx="15" cy="9" r="0.55" fill="currentColor" stroke="none"/></svg>',
   facebookStitch: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round"><circle cx="12" cy="12" r="8.8" stroke-width="1.6" stroke-dasharray="2 2.6"/><path stroke-width="1.3" d="M14.9 6.6h-2.1c-1.7 0-2.7 1.1-2.7 2.9V11H8.5v2.3h1.6V17.4h2.6V13.3h2.4l.3-2.3H12.7V9.7c0-.6.3-.9 1-.9h1.2Z"/></svg>',
-  whatsappStitch: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="1.6" stroke-dasharray="2 2.4" d="M12 3.5a8.3 8.3 0 0 0-7.2 12.4L3.5 20.5l4.8-1.3A8.3 8.3 0 1 0 12 3.5Z"/><path stroke-width="1.5" d="M8.7 8.3c.2 1.7.9 3.3 2.1 4.5 1.2 1.2 2.8 1.9 4.5 2.1"/><circle cx="8.6" cy="8.1" r="0.55" fill="currentColor" stroke="none"/><circle cx="15.4" cy="15" r="0.55" fill="currentColor" stroke="none"/></svg>'
+  whatsappStitch: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="1.6" stroke-dasharray="2 2.4" d="M12 3.5a8.3 8.3 0 0 0-7.2 12.4L3.5 20.5l4.8-1.3A8.3 8.3 0 1 0 12 3.5Z"/><path stroke-width="1.5" d="M8.7 8.3c.2 1.7.9 3.3 2.1 4.5 1.2 1.2 2.8 1.9 4.5 2.1"/><circle cx="8.6" cy="8.1" r="0.55" fill="currentColor" stroke="none"/><circle cx="15.4" cy="15" r="0.55" fill="currentColor" stroke="none"/></svg>',
+  chevronLeft: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>',
+  chevronRight: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>'
 };
+
+function initCarousel(root) {
+  if (!root) return;
+  const track = root.querySelector('.carousel-track');
+  const slides = root.querySelectorAll('.carousel-slide');
+  const dots = root.querySelectorAll('.carousel-dot');
+  const prevBtn = root.querySelector('[data-dir="-1"]');
+  const nextBtn = root.querySelector('[data-dir="1"]');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let index = 0;
+  let timer = null;
+
+  function go(i) {
+    index = (i + slides.length) % slides.length;
+    track.style.transform = `translateX(-${index * 100}%)`;
+    dots.forEach((d, di) => d.classList.toggle('is-active', di === index));
+  }
+
+  function resetTimer() {
+    clearInterval(timer);
+    if (!reduceMotion) timer = setInterval(() => go(index + 1), 5000);
+  }
+
+  prevBtn?.addEventListener('click', () => { go(index - 1); resetTimer(); });
+  nextBtn?.addEventListener('click', () => { go(index + 1); resetTimer(); });
+  dots.forEach(d => d.addEventListener('click', () => { go(+d.dataset.index); resetTimer(); }));
+  root.addEventListener('mouseenter', () => clearInterval(timer));
+  root.addEventListener('mouseleave', resetTimer);
+
+  go(0);
+  resetTimer();
+}
 
 function getLang() {
   const saved = localStorage.getItem(LANG_KEY);
@@ -134,10 +168,26 @@ function renderHome() {
     </section>
 
     <section style="padding-bottom:56px">
-      <div style="background:var(--color-accent-100);border-radius:40px;padding:44px clamp(24px,4vw,56px)">
-        <span class="tag tag-accent-2" style="margin-bottom:16px">${t.groupKicker}</span>
-        <h2 style="font-size:28px;margin:10px 0 10px;max-width:26ch">${t.groupTitle}</h2>
-        <p style="font-size:15px;line-height:1.65;max-width:58ch;margin:0 0 28px;color:color-mix(in srgb, var(--color-text) 78%, transparent)">${t.groupSub}</p>
+      <div id="group-carousel" style="background:var(--color-accent-100);border-radius:40px;padding:44px clamp(24px,4vw,56px)">
+        <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px">
+          <span class="tag tag-accent-2">${t.groupKicker}</span>
+          <div style="display:flex;gap:8px;flex:none">
+            <button type="button" class="carousel-arrow" data-dir="-1" aria-label="Précédent">${icons.chevronLeft}</button>
+            <button type="button" class="carousel-arrow" data-dir="1" aria-label="Suivant">${icons.chevronRight}</button>
+          </div>
+        </div>
+        <div class="carousel-viewport" style="overflow:hidden;margin-top:10px">
+          <div class="carousel-track" style="display:flex;transition:transform 0.5s ease">
+            ${t.groupSlides.map(s => `
+              <div class="carousel-slide" style="flex:0 0 100%;min-width:0;padding-right:8px">
+                <h2 style="font-size:28px;margin:0 0 10px;max-width:26ch">${s.title}</h2>
+                <p style="font-size:15px;line-height:1.65;max-width:58ch;margin:0;color:color-mix(in srgb, var(--color-text) 78%, transparent)">${s.sub}</p>
+              </div>`).join('')}
+          </div>
+        </div>
+        <div class="carousel-dots" style="display:flex;gap:6px;margin:20px 0 24px">
+          ${t.groupSlides.map((_, i) => `<button type="button" class="carousel-dot" data-index="${i}" aria-label="Diapositive ${i + 1}"></button>`).join('')}
+        </div>
         <div class="grid-3" style="margin-bottom:28px">
           ${t.groupPoints.map(p => `
             <div style="background:var(--color-bg);border-radius:24px;padding:20px">
@@ -174,6 +224,8 @@ function renderHome() {
         <a href="contact.html" class="btn btn-primary" style="height:44px;padding-inline:24px">${t.ctaPrimary}</a>
       </div>
     </section>`;
+
+  initCarousel(document.getElementById('group-carousel'));
 }
 
 function renderServices() {

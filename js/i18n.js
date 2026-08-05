@@ -33,8 +33,11 @@ const translations = {
         { title: "Tissus & wax", copy: "Pagne, wax, bazin, dentelle : un large choix de tissus en boutique, avec des conseils pour bien les associer." }
       ],
       groupKicker: "À la une",
-      groupTitle: "Des tenues en groupe pour votre événement",
-      groupSub: "Mariage, anniversaire, baptême, sortie d'entreprise : on coud les tenues de tout ton groupe dans un tissu unique, assorties et prêtes pour le jour J.",
+      groupSlides: [
+        { tag: "Mariage", title: "Le cortège de mariage, tenues assorties", sub: "Mariés, demoiselles et garçons d'honneur : un seul tissu, une seule teinte, un rendu impeccable pour toute la noce." },
+        { tag: "Entreprise", title: "Tenues d'équipe pour votre entreprise", sub: "Uniformes, anniversaire d'entreprise, événement corporate : toute l'équipe habillée à l'identique, du stagiaire à la direction." },
+        { tag: "Famille", title: "Baptêmes, anniversaires, fêtes de famille", sub: "Toute la famille assortie pour la photo souvenir — enfants compris, dans le tissu de votre choix." }
+      ],
       groupPoints: [
         { title: "10 tenues et plus", copy: "Cortège, famille, équipe : on prend toutes les mesures et on coud en série, sans compromis sur la finition." },
         { title: "Un seul tissu", copy: "Le tissu est acheté en gros pour tout le groupe, pour une teinte et un rendu parfaitement assortis." },
@@ -145,8 +148,11 @@ const translations = {
         { title: "Fabrics & wax", copy: "Pagne, wax, bazin, lace: a wide choice of fabrics in store, with advice on how to pair them." }
       ],
       groupKicker: "Featured",
-      groupTitle: "Group outfits for your event",
-      groupSub: "Wedding, birthday, christening, company outing: we sew your whole group's outfits in one fabric, matching and ready for the big day.",
+      groupSlides: [
+        { tag: "Wedding", title: "The bridal party, matching from head to toe", sub: "Bride, groom, bridesmaids and groomsmen: one fabric, one shade, a flawless look for the whole wedding party." },
+        { tag: "Company", title: "Team outfits for your company", sub: "Uniforms, company anniversaries, corporate events: the whole team dressed alike, from intern to management." },
+        { tag: "Family", title: "Christenings, birthdays, family gatherings", sub: "The whole family matching for the family photo — kids included, in the fabric of your choice." }
+      ],
       groupPoints: [
         { title: "10 outfits or more", copy: "Bridal party, family, team: we take every measurement and sew in a batch, without compromising the finish." },
         { title: "One single fabric", copy: "The fabric is bought in bulk for the whole group, for a perfectly matching color and look." },

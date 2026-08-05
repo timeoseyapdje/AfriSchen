@@ -207,6 +207,19 @@ textarea.input { min-height: 90px; resize: vertical; border-radius: var(--radius
 }
 .stitch-badge:hover { background: var(--color-accent-2-200); color: var(--color-accent-2-900); }
 
+.carousel-arrow {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px; border-radius: 50%; border: none; cursor: pointer;
+  background: var(--color-bg); color: var(--color-text);
+  box-shadow: var(--shadow-sm); transition: background 0.15s ease;
+}
+.carousel-arrow:hover { background: var(--color-accent-200); }
+.carousel-dot {
+  width: 8px; height: 8px; padding: 0; border: none; border-radius: 999px; cursor: pointer;
+  background: var(--color-accent-300); transition: width 0.2s ease, background 0.2s ease;
+}
+.carousel-dot.is-active { width: 22px; background: var(--color-accent-700); }
+
 @media (max-width: 860px) {
   .grid-2 { grid-template-columns: 1fr; gap: 28px; }
   .grid-3 { grid-template-columns: 1fr 1fr; }
