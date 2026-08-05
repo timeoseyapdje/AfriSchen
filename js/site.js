@@ -6,8 +6,9 @@ const icons = {
   clock: '<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>',
   share: '<svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5 15.4 17.5M15.4 6.5 8.6 10.5"/></svg>',
   image: '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="9" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>',
-  instagramStitch: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="6" stroke-dasharray="2 2.6"/><circle cx="12" cy="12" r="4.4" stroke-dasharray="2 2.6"/><circle cx="17.1" cy="6.9" r="0.6" fill="currentColor" stroke="none"/></svg>',
-  facebookStitch: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.8" stroke-dasharray="2 2.6"/><path d="M14.3 8.4h-1.6c-1.1 0-1.4.6-1.4 1.5V11h3l-.4 2.9h-2.6v6.6" stroke-dasharray="2.2 2"/></svg>'
+  instagramStitch: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.8" stroke-width="1.6" stroke-dasharray="2 2.6"/><rect x="8" y="8" width="8" height="8" rx="2.6" stroke-width="1.5"/><circle cx="12" cy="12" r="2.1" stroke-width="1.5"/><circle cx="15" cy="9" r="0.55" fill="currentColor" stroke="none"/></svg>',
+  facebookStitch: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round"><circle cx="12" cy="12" r="8.8" stroke-width="1.6" stroke-dasharray="2 2.6"/><path stroke-width="1.3" d="M14.9 6.6h-2.1c-1.7 0-2.7 1.1-2.7 2.9V11H8.5v2.3h1.6V17.4h2.6V13.3h2.4l.3-2.3H12.7V9.7c0-.6.3-.9 1-.9h1.2Z"/></svg>',
+  whatsappStitch: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="1.6" stroke-dasharray="2 2.4" d="M12 3.5a8.3 8.3 0 0 0-7.2 12.4L3.5 20.5l4.8-1.3A8.3 8.3 0 1 0 12 3.5Z"/><path stroke-width="1.5" d="M8.7 8.3c.2 1.7.9 3.3 2.1 4.5 1.2 1.2 2.8 1.9 4.5 2.1"/><circle cx="8.6" cy="8.1" r="0.55" fill="currentColor" stroke="none"/><circle cx="15.4" cy="15" r="0.55" fill="currentColor" stroke="none"/></svg>'
 };
 
 function getLang() {
@@ -60,8 +61,9 @@ function renderFooter(lang) {
           <div>${t.hours}</div>
         </div>
         <div style="font-size:13px;line-height:1.9">
-          <a href="https://wa.me/237677123456" target="_blank" rel="noopener" style="display:block;color:var(--color-accent-700);margin-bottom:10px">${t.whatsapp}</a>
+          <div style="font-weight:600;color:color-mix(in srgb, var(--color-text) 60%, transparent);text-transform:uppercase;letter-spacing:0.06em;font-size:11px;margin-bottom:8px">${t.whatsapp}</div>
           <div style="display:flex;gap:10px">
+            <a href="https://wa.me/237677123456" target="_blank" rel="noopener" class="stitch-badge" aria-label="WhatsApp" title="WhatsApp">${icons.whatsappStitch}</a>
             <a href="https://instagram.com" target="_blank" rel="noopener" class="stitch-badge" aria-label="Instagram" title="Instagram">${icons.instagramStitch}</a>
             <a href="https://facebook.com" target="_blank" rel="noopener" class="stitch-badge" aria-label="Facebook" title="Facebook">${icons.facebookStitch}</a>
           </div>
@@ -153,7 +155,7 @@ function renderHome() {
         <h2 style="font-size:30px;margin:0 0 14px">${t.splitTitle}</h2>
         <p style="font-size:15px;line-height:1.7;color:color-mix(in srgb, var(--color-text) 78%, transparent);max-width:48ch">${t.splitNote}</p>
       </div>
-      <div class="washed" style="border-radius:36px;overflow:hidden">
+      <div style="border-radius:36px;overflow:hidden">
         <img src="img/atelier.jpg" alt="L'atelier de couture, machines à coudre et fils" style="width:100%;aspect-ratio:4/3;object-fit:cover">
       </div>
     </section>
