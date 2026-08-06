@@ -208,6 +208,18 @@ function renderHome() {
       </div>
     </section>
 
+    <section class="grid-2 section">
+      <div class="washed" style="border-radius:36px;overflow:hidden">
+        ${placeholder(t.founderPhotoLabel, '4/5')}
+      </div>
+      <div>
+        <span style="display:block;font-size:13px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:12px">${t.founderKicker}</span>
+        <blockquote style="font-family:var(--font-heading);font-weight:400;font-size:clamp(20px,2.2vw,26px);line-height:1.4;margin:0 0 18px;max-width:34ch">${t.founderQuote}</blockquote>
+        <div class="card-title" style="font-size:16px">${t.founderName}</div>
+        <p style="font-size:13.5px;color:color-mix(in srgb, var(--color-text) 70%, transparent);margin:2px 0 0">${t.founderRole}</p>
+      </div>
+    </section>
+
     <section class="section">
       <blockquote style="font-family:var(--font-heading);font-size:clamp(22px,2.4vw,28px);line-height:1.4;max-width:32ch;margin:0">${t.quote}</blockquote>
       <p style="font-size:14px;color:color-mix(in srgb, var(--color-text) 70%, transparent);margin:16px 0 0">${t.quoteBy}</p>
