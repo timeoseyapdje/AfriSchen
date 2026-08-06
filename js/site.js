@@ -169,39 +169,31 @@ function renderHome() {
 
     <section style="padding-bottom:56px">
       <div id="group-carousel" style="background:var(--color-accent-100);border-radius:40px;padding:44px clamp(24px,4vw,56px)">
-        <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px">
-          <span class="tag tag-accent-2">${t.groupKicker}</span>
+        <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap">
+          <div style="max-width:60ch">
+            <span class="tag tag-accent-2" style="margin-bottom:12px">${t.groupKicker}</span>
+            <h2 style="font-size:26px;margin:10px 0 8px">${t.groupEventTitle}</h2>
+            <p style="font-size:14.5px;line-height:1.6;margin:0;color:color-mix(in srgb, var(--color-text) 78%, transparent)">${t.groupEventSub}</p>
+          </div>
           <div style="display:flex;gap:8px;flex:none">
             <button type="button" class="carousel-arrow" data-dir="-1" aria-label="Précédent">${icons.chevronLeft}</button>
             <button type="button" class="carousel-arrow" data-dir="1" aria-label="Suivant">${icons.chevronRight}</button>
           </div>
         </div>
-        <div class="carousel-viewport" style="overflow:hidden;margin-top:10px">
+        <div class="carousel-viewport" style="overflow:hidden;margin-top:22px">
           <div class="carousel-track" style="display:flex;transition:transform 0.5s ease">
-            ${t.groupSlides.map(s => `
+            ${t.groupPhotos.map(p => `
               <div class="carousel-slide" style="flex:0 0 100%;min-width:0;padding-right:8px">
-                <div class="washed" style="border-radius:28px;overflow:hidden">
-                  ${placeholder(s.photoLabel, '16/9')}
-                </div>
-                <div style="padding-top:16px">
-                  <span class="tag tag-accent-2" style="margin-bottom:10px">${s.tag}</span>
-                  <h2 style="font-size:24px;margin:10px 0 8px;max-width:26ch">${s.title}</h2>
-                  <p style="font-size:14.5px;line-height:1.6;max-width:58ch;margin:0;color:color-mix(in srgb, var(--color-text) 78%, transparent)">${s.sub}</p>
+                <div class="hover-pair washed" style="border-radius:28px">
+                  <div class="pair-a">${placeholder(p.label, '16/9')}</div>
+                  <div class="pair-b">${placeholder(p.labelAlt, '16/9')}</div>
                 </div>
               </div>`).join('')}
           </div>
         </div>
-        <div class="carousel-dots" style="display:flex;gap:6px;margin:20px 0 24px">
-          ${t.groupSlides.map((_, i) => `<button type="button" class="carousel-dot" data-index="${i}" aria-label="Diapositive ${i + 1}"></button>`).join('')}
+        <div class="carousel-dots" style="display:flex;gap:6px;margin-top:20px">
+          ${t.groupPhotos.map((_, i) => `<button type="button" class="carousel-dot" data-index="${i}" aria-label="Diapositive ${i + 1}"></button>`).join('')}
         </div>
-        <div class="grid-3" style="margin-bottom:28px">
-          ${t.groupPoints.map(p => `
-            <div style="background:var(--color-bg);border-radius:24px;padding:20px">
-              <h4 style="font-size:16px;margin:0 0 6px">${p.title}</h4>
-              <p style="font-size:13.5px;line-height:1.55;margin:0;color:color-mix(in srgb, var(--color-text) 78%, transparent)">${p.copy}</p>
-            </div>`).join('')}
-        </div>
-        <a href="contact.html" class="btn btn-primary" style="height:44px;padding-inline:24px">${t.groupCta}</a>
       </div>
     </section>
 
@@ -301,9 +293,12 @@ function renderGallery() {
 
     <section class="grid-3" style="padding-bottom:64px">
       ${g.items.map(it => `
-        <figure class="washed" style="margin:0;border-radius:24px;overflow:hidden;position:relative">
-          ${placeholder('Photo de réalisation', '4/5')}
-          <span class="tag tag-accent-2" style="position:absolute;top:12px;left:12px">${it.tag}</span>
+        <figure class="washed" style="margin:0;border-radius:24px;position:relative">
+          <div class="hover-pair">
+            <div class="pair-a">${placeholder('Photo de réalisation', '4/5')}</div>
+            <div class="pair-b">${placeholder('Autre vue', '4/5')}</div>
+          </div>
+          <span class="tag tag-accent-2" style="position:absolute;top:12px;left:12px;z-index:2">${it.tag}</span>
           <figcaption style="padding:10px 2px 0;font-size:12.5px;color:color-mix(in srgb, var(--color-text) 70%, transparent)">${it.caption}</figcaption>
         </figure>`).join('')}
     </section>`;
