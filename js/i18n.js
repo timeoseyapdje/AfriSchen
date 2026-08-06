@@ -33,12 +33,12 @@ const translations = {
         { title: "Tissus & wax", copy: "Pagne, wax, bazin, dentelle : un large choix de tissus en boutique, avec des conseils pour bien les associer." }
       ],
       groupKicker: "À la une",
-      groupEventTitle: "Le cortège de Yaoundé, tenues assorties en wax",
-      groupEventSub: "Mariés, demoiselles et garçons d'honneur habillés dans un seul tissu, pour un rendu impeccable le jour J.",
+      groupEventTitle: "Strasbourg, cet été — un mariage digne d'un bal Bridgerton",
+      groupEventSub: "Robes vaporeuses, teintes poudrées et tenues assorties pour tout le cortège : une élégance so Regency, cousue avec le savoir-faire de l'atelier.",
       groupPhotos: [
-        { label: "Mariage — photo 1", labelAlt: "Mariage — photo 1 (autre vue)" },
-        { label: "Mariage — photo 2", labelAlt: "Mariage — photo 2 (autre vue)" },
-        { label: "Mariage — photo 3", labelAlt: "Mariage — photo 3 (autre vue)" }
+        { label: "Strasbourg — photo 1", labelAlt: "Strasbourg — photo 1 (autre vue)" },
+        { label: "Strasbourg — photo 2", labelAlt: "Strasbourg — photo 2 (autre vue)" },
+        { label: "Strasbourg — photo 3", labelAlt: "Strasbourg — photo 3 (autre vue)" }
       ],
       splitKicker: "L'atelier",
       splitTitle: "Un atelier qui te ressemble",
@@ -144,12 +144,12 @@ const translations = {
         { title: "Fabrics & wax", copy: "Pagne, wax, bazin, lace: a wide choice of fabrics in store, with advice on how to pair them." }
       ],
       groupKicker: "Featured",
-      groupEventTitle: "The Yaoundé wedding party, matching in wax fabric",
-      groupEventSub: "Bride, groom, bridesmaids and groomsmen dressed in one fabric, for a flawless look on the big day.",
+      groupEventTitle: "Strasbourg, this summer — a wedding worthy of a Bridgerton ball",
+      groupEventSub: "Flowing gowns, powder pastels and matching outfits for the whole wedding party: Regency-era elegance, stitched with the workshop's craftsmanship.",
       groupPhotos: [
-        { label: "Wedding — photo 1", labelAlt: "Wedding — photo 1 (other view)" },
-        { label: "Wedding — photo 2", labelAlt: "Wedding — photo 2 (other view)" },
-        { label: "Wedding — photo 3", labelAlt: "Wedding — photo 3 (other view)" }
+        { label: "Strasbourg — photo 1", labelAlt: "Strasbourg — photo 1 (other view)" },
+        { label: "Strasbourg — photo 2", labelAlt: "Strasbourg — photo 2 (other view)" },
+        { label: "Strasbourg — photo 3", labelAlt: "Strasbourg — photo 3 (other view)" }
       ],
       splitKicker: "The workshop",
       splitTitle: "A workshop that looks like you",
