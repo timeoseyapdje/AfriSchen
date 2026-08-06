@@ -95,7 +95,6 @@ function renderFooter(lang) {
           <div>${t.hours}</div>
         </div>
         <div style="font-size:13px;line-height:1.9">
-          <div style="font-weight:600;color:color-mix(in srgb, var(--color-text) 60%, transparent);text-transform:uppercase;letter-spacing:0.06em;font-size:11px;margin-bottom:8px">${t.whatsapp}</div>
           <div style="display:flex;gap:10px">
             <a href="https://wa.me/237677123456" target="_blank" rel="noopener" class="stitch-badge" aria-label="WhatsApp" title="WhatsApp">${icons.whatsappStitch}</a>
             <a href="https://instagram.com" target="_blank" rel="noopener" class="stitch-badge" aria-label="Instagram" title="Instagram">${icons.instagramStitch}</a>

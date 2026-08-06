@@ -21,7 +21,7 @@ const translations = {
       ctaPrimary: "Prendre rendez-vous",
       ctaGhost: "Voir la galerie",
       stats: [
-        { num: "12+", label: "ans d'expérience" },
+        { num: "30+", label: "ans d'expérience" },
         { num: "600+", label: "tenues confectionnées" },
         { num: "48h", label: "retouches express" },
         { num: "100%", label: "sur mesure" }
@@ -137,7 +137,7 @@ const translations = {
       ctaPrimary: "Book an appointment",
       ctaGhost: "See the gallery",
       stats: [
-        { num: "12+", label: "years of experience" },
+        { num: "30+", label: "years of experience" },
         { num: "600+", label: "outfits made" },
         { num: "48h", label: "express alterations" },
         { num: "100%", label: "made to measure" }
