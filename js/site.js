@@ -183,9 +183,8 @@ function renderHome() {
           <div class="carousel-track" style="display:flex;transition:transform 0.5s ease">
             ${t.groupPhotos.map(p => `
               <div class="carousel-slide" style="flex:0 0 100%;min-width:0;padding-right:8px">
-                <div class="hover-pair washed" style="border-radius:28px">
-                  <div class="pair-a">${placeholder(p.label, '16/9')}</div>
-                  <div class="pair-b">${placeholder(p.labelAlt, '16/9')}</div>
+                <div class="washed" style="border-radius:28px;overflow:hidden">
+                  ${placeholder(p.label, '16/9')}
                 </div>
               </div>`).join('')}
           </div>

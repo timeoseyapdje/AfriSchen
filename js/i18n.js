@@ -36,9 +36,9 @@ const translations = {
       groupEventTitle: "Strasbourg, cet été : notre diamant de la saison a dit oui",
       groupEventSub: "Chère lectrice, jamais le beau monde n'aura tant chuchoté : robes assorties dans un tissu unique, un cortège à faire pâlir tout le Ton — cousu, comme il se doit, avec le plus grand soin.",
       groupPhotos: [
-        { label: "Strasbourg — photo 1", labelAlt: "Strasbourg — photo 1 (autre vue)" },
-        { label: "Strasbourg — photo 2", labelAlt: "Strasbourg — photo 2 (autre vue)" },
-        { label: "Strasbourg — photo 3", labelAlt: "Strasbourg — photo 3 (autre vue)" }
+        { label: "Strasbourg — photo 1" },
+        { label: "Strasbourg — photo 2" },
+        { label: "Strasbourg — photo 3" }
       ],
       splitKicker: "L'atelier",
       splitTitle: "Un atelier qui te ressemble",
@@ -152,9 +152,9 @@ const translations = {
       groupEventTitle: "Strasbourg, this summer: this season's Diamond said 'I do'",
       groupEventSub: "Dearest reader, never has the ton whispered so much: matching gowns in a single fabric, a wedding party fit to outshine every ball of the season — stitched, naturally, to perfection.",
       groupPhotos: [
-        { label: "Strasbourg — photo 1", labelAlt: "Strasbourg — photo 1 (other view)" },
-        { label: "Strasbourg — photo 2", labelAlt: "Strasbourg — photo 2 (other view)" },
-        { label: "Strasbourg — photo 3", labelAlt: "Strasbourg — photo 3 (other view)" }
+        { label: "Strasbourg — photo 1" },
+        { label: "Strasbourg — photo 2" },
+        { label: "Strasbourg — photo 3" }
       ],
       splitKicker: "The workshop",
       splitTitle: "A workshop that looks like you",
