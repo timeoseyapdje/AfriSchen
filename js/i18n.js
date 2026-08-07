@@ -68,23 +68,12 @@ const translations = {
         { tag: "Événements", title: "Tenues pour vos événements", body: "Mariages, deuils, fêtes de famille : tenues assorties pour tout le cortège, dans le respect de vos couleurs et traditions." },
         { tag: "Boutique", title: "Pagnes & wax", body: "Un choix de pagnes, wax, bazin et dentelle, avec des conseils pour bien assortir vos tenues." }
       ],
-      tarifsTitle: "Tarifs indicatifs",
-      tarifsSub: "Des prix de départ — chaque devis dépend du tissu, du modèle et des finitions.",
-      tarifsHead: ["Prestation", "Prix indicatif"],
-      tarifs: [
-        ["Robe simple sur mesure", "25 000 – 45 000 FCFA"],
-        ["Robe de soirée / mariage", "60 000 – 150 000 FCFA"],
-        ["Tenue traditionnelle (kaba, toghu)", "20 000 – 40 000 FCFA"],
-        ["Ensemble homme (chemise + pantalon)", "20 000 – 35 000 FCFA"],
-        ["Retouche", "3 000 – 8 000 FCFA"]
-      ],
-      tarifsNote: "Sur devis pour les pièces plus complexes (broderie, perles, dentelle).",
       processTitle: "Comment ça se passe",
       process: [
         { title: "Prise de contact", copy: "Tu nous écris sur WhatsApp ou tu passes à l'atelier pour parler de ton projet." },
         { title: "Mesures & tissu", copy: "On prend tes mesures et on choisit ensemble le tissu et le modèle." },
         { title: "Essayage", copy: "Un essayage avant la finition, pour un tombé parfait." },
-        { title: "Livraison", copy: "Retrait à l'atelier ou livraison dans Yaoundé, selon le délai convenu." }
+        { title: "Retrait", copy: "Retrait à l'atelier, selon le délai convenu à la prise de mesures." }
       ]
     },
     gallery: {
@@ -99,7 +88,6 @@ const translations = {
         { img: "img/a-la-une/strasbourg-5.jpg", tag: "Fête", caption: "Robe bordeaux brodée" },
         { img: "img/a-la-une/strasbourg-8.jpg", tag: "Fête", caption: "Robe rose perlée, salle de réception" },
         { img: "img/a-la-une/strasbourg-2.jpg", tag: "Fête", caption: "Robe vichy rose, place de Strasbourg" },
-        { img: "img/a-la-une/strasbourg-3.jpg", tag: "Fête", caption: "Robe turquoise et chapeau à plumes" },
         { img: "img/a-la-une/strasbourg-6.jpg", tag: "Fête", caption: "Robe dégradé turquoise et or" },
         { img: "img/a-la-une/strasbourg-7.jpg", tag: "Fête", caption: "Robe fleurie rose et chapeau" }
       ]
@@ -191,23 +179,12 @@ const translations = {
         { tag: "Events", title: "Outfits for your events", body: "Weddings, mourning, family celebrations: matching outfits for the whole party, respecting your colors and traditions." },
         { tag: "Shop", title: "Pagne & wax", body: "A choice of pagne, wax, bazin and lace, with advice on pairing them well." }
       ],
-      tarifsTitle: "Indicative pricing",
-      tarifsSub: "Starting prices — every quote depends on the fabric, the design and the finishing.",
-      tarifsHead: ["Service", "Indicative price"],
-      tarifs: [
-        ["Simple made-to-measure dress", "25,000 – 45,000 FCFA"],
-        ["Evening / wedding dress", "60,000 – 150,000 FCFA"],
-        ["Traditional outfit (kaba, toghu)", "20,000 – 40,000 FCFA"],
-        ["Men's set (shirt + trousers)", "20,000 – 35,000 FCFA"],
-        ["Alteration", "3,000 – 8,000 FCFA"]
-      ],
-      tarifsNote: "Quoted individually for more complex pieces (embroidery, beading, lace).",
       processTitle: "How it works",
       process: [
         { title: "Get in touch", copy: "Message us on WhatsApp or stop by the workshop to talk about your project." },
         { title: "Measurements & fabric", copy: "We take your measurements and choose the fabric and design together." },
         { title: "Fitting", copy: "A fitting before finishing, for a perfect drape." },
-        { title: "Delivery", copy: "Pickup at the workshop or delivery within Yaoundé, on the agreed timeline." }
+        { title: "Pickup", copy: "Pickup at the workshop, on the timeline agreed at your fitting." }
       ]
     },
     gallery: {
@@ -222,7 +199,6 @@ const translations = {
         { img: "img/a-la-une/strasbourg-5.jpg", tag: "Celebration", caption: "Embroidered burgundy gown" },
         { img: "img/a-la-une/strasbourg-8.jpg", tag: "Celebration", caption: "Beaded pink gown, reception hall" },
         { img: "img/a-la-une/strasbourg-2.jpg", tag: "Celebration", caption: "Pink gingham gown, Strasbourg square" },
-        { img: "img/a-la-une/strasbourg-3.jpg", tag: "Celebration", caption: "Turquoise gown and feather hat" },
         { img: "img/a-la-une/strasbourg-6.jpg", tag: "Celebration", caption: "Turquoise and gold ombré gown" },
         { img: "img/a-la-une/strasbourg-7.jpg", tag: "Celebration", caption: "Pink floral gown and hat" }
       ]

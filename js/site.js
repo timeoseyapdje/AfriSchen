@@ -256,20 +256,6 @@ function renderServices() {
         </div>`).join('')}
     </section>
 
-    <section style="padding-bottom:56px">
-      <h2 style="font-size:28px;margin:0 0 8px">${s.tarifsTitle}</h2>
-      <p style="font-size:14.5px;color:color-mix(in srgb, var(--color-text) 75%, transparent);margin:0 0 20px;max-width:56ch">${s.tarifsSub}</p>
-      <div style="overflow-x:auto">
-        <table class="table">
-          <thead><tr><th>${s.tarifsHead[0]}</th><th>${s.tarifsHead[1]}</th></tr></thead>
-          <tbody>
-            ${s.tarifs.map(row => `<tr><td>${row[0]}</td><td>${row[1]}</td></tr>`).join('')}
-          </tbody>
-        </table>
-      </div>
-      <p style="font-size:12.5px;color:color-mix(in srgb, var(--color-text) 60%, transparent);margin-top:12px">${s.tarifsNote}</p>
-    </section>
-
     <section style="padding-bottom:64px">
       <h2 style="font-size:28px;margin:0 0 28px">${s.processTitle}</h2>
       <div class="grid-4">
@@ -303,9 +289,11 @@ function renderGallery() {
 
     <section class="grid-3" style="padding-bottom:64px">
       ${g.items.map(it => `
-        <figure style="margin:0;border-radius:24px;position:relative;overflow:hidden">
-          <img src="${it.img}" alt="${it.caption}" style="width:100%;aspect-ratio:4/5;object-fit:cover">
-          <span class="tag tag-accent-2" style="position:absolute;top:12px;left:12px;z-index:2">${it.tag}</span>
+        <figure style="margin:0">
+          <div style="border-radius:24px;overflow:hidden;position:relative">
+            <img src="${it.img}" alt="${it.caption}" style="width:100%;aspect-ratio:4/5;object-fit:cover">
+            <span class="tag tag-accent-2" style="position:absolute;top:12px;left:12px;z-index:2">${it.tag}</span>
+          </div>
           <figcaption style="padding:10px 2px 0;font-size:12.5px;color:color-mix(in srgb, var(--color-text) 70%, transparent)">${it.caption}</figcaption>
         </figure>`).join('')}
     </section>`;
