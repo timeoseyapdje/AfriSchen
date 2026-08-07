@@ -182,9 +182,9 @@ function renderHome() {
         <div class="carousel-viewport" style="overflow:hidden;margin-top:22px">
           <div class="carousel-track" style="display:flex;transition:transform 0.5s ease">
             ${t.groupPhotos.map(p => `
-              <div class="carousel-slide" style="flex:0 0 100%;min-width:0;padding-right:8px">
-                <div class="washed" style="border-radius:28px;overflow:hidden">
-                  ${placeholder(p.label, '16/9')}
+              <div class="carousel-slide" style="flex:0 0 100%;min-width:0;padding-right:8px;display:flex;justify-content:center">
+                <div style="border-radius:28px;overflow:hidden;max-width:420px;width:100%">
+                  <img src="${p.img}" alt="${p.alt}" style="width:100%;aspect-ratio:3/4;object-fit:cover">
                 </div>
               </div>`).join('')}
           </div>
@@ -303,11 +303,8 @@ function renderGallery() {
 
     <section class="grid-3" style="padding-bottom:64px">
       ${g.items.map(it => `
-        <figure class="washed" style="margin:0;border-radius:24px;position:relative">
-          <div class="hover-pair">
-            <div class="pair-a">${placeholder('Photo de réalisation', '4/5')}</div>
-            <div class="pair-b">${placeholder('Autre vue', '4/5')}</div>
-          </div>
+        <figure style="margin:0;border-radius:24px;position:relative;overflow:hidden">
+          <img src="${it.img}" alt="${it.caption}" style="width:100%;aspect-ratio:4/5;object-fit:cover">
           <span class="tag tag-accent-2" style="position:absolute;top:12px;left:12px;z-index:2">${it.tag}</span>
           <figcaption style="padding:10px 2px 0;font-size:12.5px;color:color-mix(in srgb, var(--color-text) 70%, transparent)">${it.caption}</figcaption>
         </figure>`).join('')}

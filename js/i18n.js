@@ -36,9 +36,11 @@ const translations = {
       groupEventTitle: "Strasbourg, cet été : notre diamant de la saison a dit oui",
       groupEventSub: "Chère lectrice, jamais le beau monde n'aura tant chuchoté : robes assorties dans un tissu unique, un cortège à faire pâlir tout le Ton — cousu, comme il se doit, avec le plus grand soin.",
       groupPhotos: [
-        { label: "Strasbourg — photo 1" },
-        { label: "Strasbourg — photo 2" },
-        { label: "Strasbourg — photo 3" }
+        { img: "img/a-la-une/strasbourg-mariee-1.jpg", alt: "La mariée, robe en dentelle et bouquet, Strasbourg" },
+        { img: "img/a-la-une/strasbourg-1.jpg", alt: "Duo en robes menthe assorties, jardin de Strasbourg" },
+        { img: "img/a-la-une/strasbourg-2.jpg", alt: "Robe vichy rose, place de Strasbourg" },
+        { img: "img/a-la-une/strasbourg-3.jpg", alt: "Robe turquoise et chapeau à plumes, Strasbourg" },
+        { img: "img/a-la-une/strasbourg-4.jpg", alt: "Duo sous ombrelle, Strasbourg" }
       ],
       splitKicker: "L'atelier",
       splitTitle: "Un atelier qui te ressemble",
@@ -86,15 +88,11 @@ const translations = {
       title: "La galerie",
       sub: "Un aperçu des tenues sorties de l'atelier — mariages, tenues traditionnelles et pièces de fête.",
       items: [
-        { tag: "Mariage", caption: "Robe de mariée, dentelle française" },
-        { tag: "Traditionnel", caption: "Ensemble toghu, cérémonie" },
-        { tag: "Fête", caption: "Robe de soirée, wax et bazin" },
-        { tag: "Mariage", caption: "Tenues assorties du cortège" },
-        { tag: "Traditionnel", caption: "Kaba ndop, fête des mères" },
-        { tag: "Fête", caption: "Ensemble homme, chemise wax" },
-        { tag: "Mariage", caption: "Robe civile, satin duchesse" },
-        { tag: "Traditionnel", caption: "Boubou brodé, grande tenue" },
-        { tag: "Fête", caption: "Tenue enfant assortie" }
+        { img: "img/a-la-une/strasbourg-mariee-1.jpg", tag: "Mariage", caption: "Robe de mariée, dentelle et bouquet" },
+        { img: "img/a-la-une/strasbourg-1.jpg", tag: "Mariage", caption: "Duo en robes menthe, cortège assorti" },
+        { img: "img/a-la-une/strasbourg-4.jpg", tag: "Mariage", caption: "Duo sous ombrelle, tenues assorties" },
+        { img: "img/a-la-une/strasbourg-2.jpg", tag: "Fête", caption: "Robe vichy rose, place de Strasbourg" },
+        { img: "img/a-la-une/strasbourg-3.jpg", tag: "Fête", caption: "Robe turquoise et chapeau à plumes" }
       ]
     },
     contact: {
@@ -152,9 +150,11 @@ const translations = {
       groupEventTitle: "Strasbourg, this summer: this season's Diamond said 'I do'",
       groupEventSub: "Dearest reader, never has the ton whispered so much: matching gowns in a single fabric, a wedding party fit to outshine every ball of the season — stitched, naturally, to perfection.",
       groupPhotos: [
-        { label: "Strasbourg — photo 1" },
-        { label: "Strasbourg — photo 2" },
-        { label: "Strasbourg — photo 3" }
+        { img: "img/a-la-une/strasbourg-mariee-1.jpg", alt: "The bride, lace gown and bouquet, Strasbourg" },
+        { img: "img/a-la-une/strasbourg-1.jpg", alt: "Matching mint gowns, Strasbourg garden" },
+        { img: "img/a-la-une/strasbourg-2.jpg", alt: "Pink gingham gown, Strasbourg square" },
+        { img: "img/a-la-une/strasbourg-3.jpg", alt: "Turquoise gown and feather hat, Strasbourg" },
+        { img: "img/a-la-une/strasbourg-4.jpg", alt: "Duo under a parasol, Strasbourg" }
       ],
       splitKicker: "The workshop",
       splitTitle: "A workshop that looks like you",
@@ -202,15 +202,11 @@ const translations = {
       title: "The gallery",
       sub: "A look at outfits from the workshop — weddings, traditional wear and celebration pieces.",
       items: [
-        { tag: "Wedding", caption: "Bridal gown, French lace" },
-        { tag: "Traditional", caption: "Toghu set, ceremony" },
-        { tag: "Celebration", caption: "Evening dress, wax and bazin" },
-        { tag: "Wedding", caption: "Matching bridal party outfits" },
-        { tag: "Traditional", caption: "Ndop kaba, mother's day" },
-        { tag: "Celebration", caption: "Men's set, wax shirt" },
-        { tag: "Wedding", caption: "Civil dress, duchess satin" },
-        { tag: "Traditional", caption: "Embroidered boubou, grand outfit" },
-        { tag: "Celebration", caption: "Matching kids' outfit" }
+        { img: "img/a-la-une/strasbourg-mariee-1.jpg", tag: "Wedding", caption: "Bridal gown, lace and bouquet" },
+        { img: "img/a-la-une/strasbourg-1.jpg", tag: "Wedding", caption: "Matching mint gowns, wedding party" },
+        { img: "img/a-la-une/strasbourg-4.jpg", tag: "Wedding", caption: "Duo under a parasol, matching outfits" },
+        { img: "img/a-la-une/strasbourg-2.jpg", tag: "Celebration", caption: "Pink gingham gown, Strasbourg square" },
+        { img: "img/a-la-une/strasbourg-3.jpg", tag: "Celebration", caption: "Turquoise gown and feather hat" }
       ]
     },
     contact: {
