@@ -207,8 +207,8 @@ function renderHome() {
     </section>
 
     <section class="grid-2 section">
-      <div class="washed" style="border-radius:36px;overflow:hidden">
-        ${placeholder(t.founderPhotoLabel, '4/5')}
+      <div style="border-radius:36px;overflow:hidden">
+        <img src="img/couturiere.jpg" alt="Evaudie Lea Kamgang, couturière" style="width:100%;aspect-ratio:4/5;object-fit:cover">
       </div>
       <div>
         <span style="display:block;font-size:13px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:12px">${t.founderKicker}</span>

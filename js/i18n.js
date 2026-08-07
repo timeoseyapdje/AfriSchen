@@ -36,11 +36,16 @@ const translations = {
       groupEventTitle: "Strasbourg, cet été : notre diamant de la saison a dit oui",
       groupEventSub: "Chère lectrice, jamais le beau monde n'aura tant chuchoté : robes assorties dans un tissu unique, un cortège à faire pâlir tout le Ton — cousu, comme il se doit, avec le plus grand soin.",
       groupPhotos: [
+        { img: "img/a-la-une/strasbourg-mariee-2.jpg", alt: "La mariée, dentelle et plumes, Strasbourg" },
         { img: "img/a-la-une/strasbourg-mariee-1.jpg", alt: "La mariée, robe en dentelle et bouquet, Strasbourg" },
         { img: "img/a-la-une/strasbourg-1.jpg", alt: "Duo en robes menthe assorties, jardin de Strasbourg" },
+        { img: "img/a-la-une/strasbourg-4.jpg", alt: "Duo sous ombrelle, Strasbourg" },
+        { img: "img/a-la-une/strasbourg-5.jpg", alt: "Robe bordeaux brodée, Strasbourg" },
+        { img: "img/a-la-une/strasbourg-8.jpg", alt: "Robe rose perlée, salle de réception" },
         { img: "img/a-la-une/strasbourg-2.jpg", alt: "Robe vichy rose, place de Strasbourg" },
         { img: "img/a-la-une/strasbourg-3.jpg", alt: "Robe turquoise et chapeau à plumes, Strasbourg" },
-        { img: "img/a-la-une/strasbourg-4.jpg", alt: "Duo sous ombrelle, Strasbourg" }
+        { img: "img/a-la-une/strasbourg-6.jpg", alt: "Robe dégradé turquoise et or, Strasbourg" },
+        { img: "img/a-la-une/strasbourg-7.jpg", alt: "Robe fleurie rose et chapeau, Strasbourg" }
       ],
       splitKicker: "L'atelier",
       splitTitle: "Un atelier qui te ressemble",
@@ -49,7 +54,6 @@ const translations = {
       founderName: "Evaudie Lea Kamgang",
       founderRole: "Fondatrice de l'atelier, 30 ans de métier",
       founderQuote: "Depuis trente ans, mes mains n'ont jamais cessé de coudre. J'ai appris seule, à la machine à pédale, avec beaucoup de patience — et j'ai vu Yaoundé changer sans jamais lâcher mon fil. Chaque tenue qui sort de cet atelier porte un peu de moi, et beaucoup de vous.",
-      founderPhotoLabel: "Photo — Evaudie Lea Kamgang",
       quote: "« J'ai apporté une photo trouvée en ligne et je suis repartie avec la robe de mes rêves, à ma taille exacte. »",
       quoteBy: "— Marinda, mariée en 2026",
       closeTitle: "Ta prochaine tenue commence ici",
@@ -88,11 +92,16 @@ const translations = {
       title: "La galerie",
       sub: "Un aperçu des tenues sorties de l'atelier — mariages, tenues traditionnelles et pièces de fête.",
       items: [
+        { img: "img/a-la-une/strasbourg-mariee-2.jpg", tag: "Mariage", caption: "Robe de mariée, dentelle et plumes" },
         { img: "img/a-la-une/strasbourg-mariee-1.jpg", tag: "Mariage", caption: "Robe de mariée, dentelle et bouquet" },
         { img: "img/a-la-une/strasbourg-1.jpg", tag: "Mariage", caption: "Duo en robes menthe, cortège assorti" },
         { img: "img/a-la-une/strasbourg-4.jpg", tag: "Mariage", caption: "Duo sous ombrelle, tenues assorties" },
+        { img: "img/a-la-une/strasbourg-5.jpg", tag: "Fête", caption: "Robe bordeaux brodée" },
+        { img: "img/a-la-une/strasbourg-8.jpg", tag: "Fête", caption: "Robe rose perlée, salle de réception" },
         { img: "img/a-la-une/strasbourg-2.jpg", tag: "Fête", caption: "Robe vichy rose, place de Strasbourg" },
-        { img: "img/a-la-une/strasbourg-3.jpg", tag: "Fête", caption: "Robe turquoise et chapeau à plumes" }
+        { img: "img/a-la-une/strasbourg-3.jpg", tag: "Fête", caption: "Robe turquoise et chapeau à plumes" },
+        { img: "img/a-la-une/strasbourg-6.jpg", tag: "Fête", caption: "Robe dégradé turquoise et or" },
+        { img: "img/a-la-une/strasbourg-7.jpg", tag: "Fête", caption: "Robe fleurie rose et chapeau" }
       ]
     },
     contact: {
@@ -150,11 +159,16 @@ const translations = {
       groupEventTitle: "Strasbourg, this summer: this season's Diamond said 'I do'",
       groupEventSub: "Dearest reader, never has the ton whispered so much: matching gowns in a single fabric, a wedding party fit to outshine every ball of the season — stitched, naturally, to perfection.",
       groupPhotos: [
+        { img: "img/a-la-une/strasbourg-mariee-2.jpg", alt: "The bride, lace and feathers, Strasbourg" },
         { img: "img/a-la-une/strasbourg-mariee-1.jpg", alt: "The bride, lace gown and bouquet, Strasbourg" },
         { img: "img/a-la-une/strasbourg-1.jpg", alt: "Matching mint gowns, Strasbourg garden" },
+        { img: "img/a-la-une/strasbourg-4.jpg", alt: "Duo under a parasol, Strasbourg" },
+        { img: "img/a-la-une/strasbourg-5.jpg", alt: "Embroidered burgundy gown, Strasbourg" },
+        { img: "img/a-la-une/strasbourg-8.jpg", alt: "Beaded pink gown, reception hall" },
         { img: "img/a-la-une/strasbourg-2.jpg", alt: "Pink gingham gown, Strasbourg square" },
         { img: "img/a-la-une/strasbourg-3.jpg", alt: "Turquoise gown and feather hat, Strasbourg" },
-        { img: "img/a-la-une/strasbourg-4.jpg", alt: "Duo under a parasol, Strasbourg" }
+        { img: "img/a-la-une/strasbourg-6.jpg", alt: "Turquoise and gold ombré gown, Strasbourg" },
+        { img: "img/a-la-une/strasbourg-7.jpg", alt: "Pink floral gown and hat, Strasbourg" }
       ],
       splitKicker: "The workshop",
       splitTitle: "A workshop that looks like you",
@@ -163,7 +177,6 @@ const translations = {
       founderName: "Evaudie Lea Kamgang",
       founderRole: "Founder of the workshop, 30 years in the craft",
       founderQuote: "For thirty years, my hands have never stopped sewing. I taught myself, on a pedal machine, with a great deal of patience — and I've watched Yaoundé change without ever letting go of my thread. Every outfit that leaves this workshop carries a piece of me, and a great deal of you.",
-      founderPhotoLabel: "Photo — Evaudie Lea Kamgang",
       quote: "\"I brought in a photo I'd found online and left with the dress of my dreams, in my exact size.\"",
       quoteBy: "— Marinda, married in 2026",
       closeTitle: "Your next outfit starts here",
@@ -202,11 +215,16 @@ const translations = {
       title: "The gallery",
       sub: "A look at outfits from the workshop — weddings, traditional wear and celebration pieces.",
       items: [
+        { img: "img/a-la-une/strasbourg-mariee-2.jpg", tag: "Wedding", caption: "Bridal gown, lace and feathers" },
         { img: "img/a-la-une/strasbourg-mariee-1.jpg", tag: "Wedding", caption: "Bridal gown, lace and bouquet" },
         { img: "img/a-la-une/strasbourg-1.jpg", tag: "Wedding", caption: "Matching mint gowns, wedding party" },
         { img: "img/a-la-une/strasbourg-4.jpg", tag: "Wedding", caption: "Duo under a parasol, matching outfits" },
+        { img: "img/a-la-une/strasbourg-5.jpg", tag: "Celebration", caption: "Embroidered burgundy gown" },
+        { img: "img/a-la-une/strasbourg-8.jpg", tag: "Celebration", caption: "Beaded pink gown, reception hall" },
         { img: "img/a-la-une/strasbourg-2.jpg", tag: "Celebration", caption: "Pink gingham gown, Strasbourg square" },
-        { img: "img/a-la-une/strasbourg-3.jpg", tag: "Celebration", caption: "Turquoise gown and feather hat" }
+        { img: "img/a-la-une/strasbourg-3.jpg", tag: "Celebration", caption: "Turquoise gown and feather hat" },
+        { img: "img/a-la-une/strasbourg-6.jpg", tag: "Celebration", caption: "Turquoise and gold ombré gown" },
+        { img: "img/a-la-une/strasbourg-7.jpg", tag: "Celebration", caption: "Pink floral gown and hat" }
       ]
     },
     contact: {
