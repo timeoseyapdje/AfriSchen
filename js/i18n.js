@@ -36,7 +36,6 @@ const translations = {
       groupEventTitle: "Strasbourg, cet été : notre diamant de la saison a dit oui",
       groupEventSub: "Chère lectrice, jamais le beau monde n'aura tant chuchoté : robes assorties dans un tissu unique, un cortège à faire pâlir tout le Ton — cousu, comme il se doit, avec le plus grand soin.",
       groupPhotos: [
-        { img: "img/a-la-une/strasbourg-mariee-2.jpg", alt: "La mariée, dentelle et plumes, Strasbourg" },
         { img: "img/a-la-une/strasbourg-mariee-1.jpg", alt: "La mariée, robe en dentelle et bouquet, Strasbourg" },
         { img: "img/a-la-une/strasbourg-1.jpg", alt: "Duo en robes menthe assorties, jardin de Strasbourg" },
         { img: "img/a-la-une/strasbourg-4.jpg", alt: "Duo sous ombrelle, Strasbourg" },
@@ -81,7 +80,6 @@ const translations = {
       title: "La galerie",
       sub: "Un aperçu des tenues sorties de l'atelier — mariages, tenues traditionnelles et pièces de fête.",
       items: [
-        { img: "img/a-la-une/strasbourg-mariee-2.jpg", tag: "Mariage", caption: "Robe de mariée, dentelle et plumes" },
         { img: "img/a-la-une/strasbourg-mariee-1.jpg", tag: "Mariage", caption: "Robe de mariée, dentelle et bouquet" },
         { img: "img/a-la-une/strasbourg-1.jpg", tag: "Mariage", caption: "Duo en robes menthe, cortège assorti" },
         { img: "img/a-la-une/strasbourg-4.jpg", tag: "Mariage", caption: "Duo sous ombrelle, tenues assorties" },
@@ -147,7 +145,6 @@ const translations = {
       groupEventTitle: "Strasbourg, this summer: this season's Diamond said 'I do'",
       groupEventSub: "Dearest reader, never has the ton whispered so much: matching gowns in a single fabric, a wedding party fit to outshine every ball of the season — stitched, naturally, to perfection.",
       groupPhotos: [
-        { img: "img/a-la-une/strasbourg-mariee-2.jpg", alt: "The bride, lace and feathers, Strasbourg" },
         { img: "img/a-la-une/strasbourg-mariee-1.jpg", alt: "The bride, lace gown and bouquet, Strasbourg" },
         { img: "img/a-la-une/strasbourg-1.jpg", alt: "Matching mint gowns, Strasbourg garden" },
         { img: "img/a-la-une/strasbourg-4.jpg", alt: "Duo under a parasol, Strasbourg" },
@@ -192,7 +189,6 @@ const translations = {
       title: "The gallery",
       sub: "A look at outfits from the workshop — weddings, traditional wear and celebration pieces.",
       items: [
-        { img: "img/a-la-une/strasbourg-mariee-2.jpg", tag: "Wedding", caption: "Bridal gown, lace and feathers" },
         { img: "img/a-la-une/strasbourg-mariee-1.jpg", tag: "Wedding", caption: "Bridal gown, lace and bouquet" },
         { img: "img/a-la-une/strasbourg-1.jpg", tag: "Wedding", caption: "Matching mint gowns, wedding party" },
         { img: "img/a-la-une/strasbourg-4.jpg", tag: "Wedding", caption: "Duo under a parasol, matching outfits" },
