@@ -107,8 +107,8 @@ function renderFooter(lang) {
           <div class="card-title" style="font-size:15px;margin-bottom:2px">${t.newsletterTitle}</div>
           <div style="font-size:12.5px;color:color-mix(in srgb, var(--color-text) 70%, transparent)">${t.newsletterSub}</div>
         </div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap">
-          <input class="input" type="email" placeholder="${t.newsletterPlaceholder}" style="min-width:220px">
+        <div style="display:flex;gap:8px;flex-wrap:wrap;max-width:100%">
+          <input class="input" type="email" placeholder="${t.newsletterPlaceholder}" style="min-width:min(220px,100%)">
           <button type="button" class="btn btn-primary">${t.newsletterCta}</button>
         </div>
       </div>
